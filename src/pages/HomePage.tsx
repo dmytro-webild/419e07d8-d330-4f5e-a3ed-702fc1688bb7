@@ -133,7 +133,7 @@ export default function HomePage() {
               category: "Performance Ads | +280% ROAS",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -141,7 +141,7 @@ export default function HomePage() {
               category: "SEO Ranking | #1 Google Rank",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -149,7 +149,7 @@ export default function HomePage() {
               category: "TikTok Ads & UGC | 4.2M Reach",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -157,7 +157,7 @@ export default function HomePage() {
               category: "D2C Funnel | 3.8% CRO",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -165,7 +165,7 @@ export default function HomePage() {
               category: "Google Search Ads | +195% Bookings",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -173,7 +173,7 @@ export default function HomePage() {
               category: "B2B SEO & Ads | 34% Trial Lift",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4#_wi=1",
               href: "/work"
             },
             {
@@ -181,7 +181,7 @@ export default function HomePage() {
               category: "Local SEO & Social Ads | 2.4x Volume",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
+              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4#_wi=1",
               href: "/work"
             }
           ]}
