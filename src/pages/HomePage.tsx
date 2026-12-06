@@ -66,7 +66,7 @@ export default function HomePage() {
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
           label="Growth Engine"
-          title="Full-Funnel Digital Services"
+          title="a=A Digital and Creative Groqwth House"
           description="Everything your brand needs to capture search intent, run high-ROAS ad campaigns, and maximize customer lifetime value."
           items={[
             {
