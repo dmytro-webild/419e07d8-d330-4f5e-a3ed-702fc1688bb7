@@ -112,7 +112,7 @@ export default function BlogPage() {
           </Reveal>
           <Reveal variant="up" delay={0.2}>
             <p className="text-base md:text-lg text-white/70 max-w-3xl leading-relaxed">
-              Actionable guides on performance ads, technical SEO ranking, conversion rate optimization, and brand scaling strategies from the Undertow team.
+              Actionable guides on performance ads, technical SEO ranking, conversion rate optimization, and brand scaling strategies from the Velocity Thrust team.
             </p>
           </Reveal>
         </div>
