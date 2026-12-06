@@ -50,7 +50,7 @@ export default function HomePage() {
             },
             {
               index: "03",
-              title: "At the bottom, there's room for your growth story.",
+              title: "At the bottom, there's room for your growt.",
               description: "Let's turn your ad spend and search traffic into exponential ROI.",
               from: 0.58,
               to: 0.72,
