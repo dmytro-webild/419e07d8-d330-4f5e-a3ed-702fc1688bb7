@@ -1,5 +1,6 @@
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
-import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
+import VelocityGrowthSystemSection from "@/components/sections/features/VelocityGrowthSystemSection";
+import PathwaysSection from "@/components/sections/features/PathwaysSection";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
 import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
@@ -29,7 +30,7 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Velocity Thrust",
-            description: "A Digital & Creative Growth Agency. We scale ambitious brands through performance ads, SEO ranking dominance, and high-converting digital experiences."
+            description: "A Digital & Creative Growth Agency. We scale ambitious brands through performance ads, SEO & search dominance, high-converting websites, and organic social systems."
           }}
           chapters={[
             {
@@ -63,66 +64,17 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
-        <ServicesParticleBento
-          label="DIGITAL GROWTH AGENCY"
-          title="A Digital & Creative Growth House    "
-          description="We connect marketing, technology and AI into growth systems that attract customers, convert opportunities and scale your business."
-          items={[
-            {
-              title: "Performance Ads & Paid Social",
-              description: "High-ROAS Meta, Google Search, Shopping, and TikTok ad campaigns engineered to scale revenue predictably.",
-              tags: [
-                "Meta & Google Ads",
-                "Retargeting Funnels",
-                "ROAS Optimization"
-              ],
-              icon: "growth"
-            },
-            {
-              title: "SEO & Search Dominance",
-              description: "Technical SEO, intent-focused content strategy, and backlink acceleration to secure #1 organic search rankings.",
-              tags: [
-                "#1 Keyword Ranks",
-                "Technical SEO",
-                "Search Dominance"
-              ],
-              icon: "browser"
-            },
-            {
-              title: "Creative Production & Video Ads",
-              description: "High-converting UGC, viral ad creatives, and 3D visual assets built to capture immediate scroll attention.",
-              tags: [
-                "Performance Creative",
-                "UGC & Video Ads",
-                "3D Visual Assets"
-              ],
-              icon: "nib"
-            },
-            {
-              title: "Conversion Web & Landing Pages",
-              description: "High-speed landing pages and ecommerce funnels optimized for high ROAS and seamless micro-conversions.",
-              tags: [
-                "CRO Funnels",
-                "High-Speed Web",
-                "Checkout Optimization"
-              ],
-              icon: "code"
-            },
-            {
-              title: "Data Analytics & Scale Strategy",
-              description: "Multi-touch attribution, revenue analytics, and LTV expansion playbooks for enterprise growth.",
-              tags: [
-                "Attribution Modeling",
-                "Analytics & LTV",
-                "Scale Playbooks"
-              ],
-              icon: "bag"
-            }
-          ]}
-        />
+      {/* Velocity Growth System Section */}
+      <div id="growth-system" data-webild-section="VelocityGrowthSystemSection" data-webild-section-id="VelocityGrowthSystemSection-1" data-section="services" data-scene>
+        <VelocityGrowthSystemSection />
       </div>
 
+      {/* Pathways & Working Process Section */}
+      <div id="pathways" data-webild-section="PathwaysSection" data-webild-section-id="PathwaysSection-1" data-section="pathways" data-scene>
+        <PathwaysSection />
+      </div>
+
+      {/* Selected Work Reel */}
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
           label="Selected Growth Projects"
@@ -188,6 +140,7 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Testimonials */}
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
           label="Client Impact"
@@ -255,6 +208,7 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Growth Audit Contact Room */}
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
           label="Growth Audit"

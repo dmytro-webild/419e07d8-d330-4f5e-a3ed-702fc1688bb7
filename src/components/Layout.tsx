@@ -9,6 +9,7 @@ export default function Layout() {
 
   const navLinks = [
     { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
     { name: "About Us", href: "/about" },
     { name: "Our Work", href: "/work" },
     { name: "Contact Us", href: "/contact" },
@@ -55,7 +56,9 @@ export default function Layout() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5 backdrop-blur-md">
             {navLinks.map((link) => {
-              const isActive = location.pathname === link.href;
+              const isActive =
+                location.pathname === link.href ||
+                (link.href === "/services" && location.pathname.startsWith("/services"));
               return (
                 <Link
                   key={link.href}
@@ -98,7 +101,9 @@ export default function Layout() {
           <div className="md:hidden bg-black/95 backdrop-blur-xl border-b border-white/15 px-6 py-6 space-y-4 animate-in fade-in slide-in-from-top-4 duration-200">
             <nav className="flex flex-col space-y-3">
               {navLinks.map((link) => {
-                const isActive = location.pathname === link.href;
+                const isActive =
+                  location.pathname === link.href ||
+                  (link.href === "/services" && location.pathname.startsWith("/services"));
                 return (
                   <Link
                     key={link.href}
@@ -159,6 +164,7 @@ export default function Layout() {
               <h4 className="text-xs font-mono uppercase tracking-[0.2em] text-white/50">Navigation</h4>
               <ul className="space-y-2 text-sm">
                 <li><Link to="/" className="hover:text-white transition-colors text-white/70">Home</Link></li>
+                <li><Link to="/services" className="hover:text-white transition-colors text-white/70">Services Hub</Link></li>
                 <li><Link to="/about" className="hover:text-white transition-colors text-white/70">About Us</Link></li>
                 <li><Link to="/work" className="hover:text-white transition-colors text-white/70">Our Work</Link></li>
                 <li><Link to="/contact" className="hover:text-white transition-colors text-white/70">Contact Us</Link></li>
@@ -167,13 +173,12 @@ export default function Layout() {
 
             {/* Column 3: Growth Services */}
             <div className="md:col-span-4 space-y-3">
-              <h4 className="text-xs font-mono uppercase tracking-[0.2em] text-white/50">Core Capabilities</h4>
+              <h4 className="text-xs font-mono uppercase tracking-[0.2em] text-white/50">Core Services</h4>
               <ul className="space-y-2 text-sm text-white/70">
-                <li>• Performance Ads & Paid Social (Meta & Google)</li>
-                <li>• SEO & Keyword Acceleration (#1 Ranks)</li>
-                <li>• Creative Video Ads & UGC Production</li>
-                <li>• Landing Page Conversion Rate Optimization (CRO)</li>
-                <li>• Multi-Touch Attribution & Data Strategy</li>
+                <li><Link to="/services/performance-ads" className="hover:text-white transition-colors">• Performance Ads (Meta & Google)</Link></li>
+                <li><Link to="/services/seo" className="hover:text-white transition-colors">• SEO, AEO & GEO Search Dominance</Link></li>
+                <li><Link to="/services/web-design" className="hover:text-white transition-colors">• Web Design & Conversion Funnels</Link></li>
+                <li><Link to="/services/social-media" className="hover:text-white transition-colors">• Social Media Management & UGC</Link></li>
               </ul>
             </div>
           </div>
