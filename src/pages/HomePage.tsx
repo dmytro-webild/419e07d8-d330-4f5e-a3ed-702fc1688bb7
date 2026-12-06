@@ -12,12 +12,12 @@ export default function HomePage() {
           brand="Undertow Studio"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/saas-product.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
-            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/racing-driver.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/prebiotic-soda.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/craft-soda.mp4",
-            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/saas-product.mp4",
-            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/burger-restaurant.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/racing-driver.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/seaside-hotel.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/joes-coffee.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/le-cercle.mp4",
@@ -25,33 +25,33 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/bakery.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/rev-productions.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/kinimatic.mp4",
-            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/burger-restaurant.mp4"
           ]}
           intro={{
             title: "Undertow",
-            description: "A web design studio. We build websites people fall into."
+            description: "A Digital & Creative Growth Agency. We scale ambitious brands through performance ads, SEO ranking dominance, and high-converting digital experiences."
           }}
           chapters={[
             {
               index: "01",
-              title: "Every screen is a site we shipped.",
-              description: "Watches, cars, coffee, safaris, hotels. Every one of them is live.",
+              title: "Every screen is a campaign we scaled.",
+              description: "Performance ad campaigns, SEO rankings, high-conversion funnels, and brand growth systems.",
               from: 0.14,
               to: 0.32,
               align: "left"
             },
             {
               index: "02",
-              title: "Scroll faster. The walls keep up.",
-              description: "Dive and the screens spin with you. Climb back up and they turn the other way.",
+              title: "Scroll faster. Growth momentum keeps building.",
+              description: "From viral Meta & TikTok paid ads to #1 search engine ranks, explore our client results.",
               from: 0.36,
               to: 0.54,
               align: "right"
             },
             {
               index: "03",
-              title: "At the bottom, there's room for one more.",
-              description: "Yours.",
+              title: "At the bottom, there's room for your growth story.",
+              description: "Let's turn your ad spend and search traffic into exponential ROI.",
               from: 0.58,
               to: 0.72,
               align: "left"
@@ -65,59 +65,59 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
-          label="Services"
-          title="What we build"
-          description="One studio for everything your site needs, from the first sketch to the thousandth visitor."
+          label="Growth Engine"
+          title="Full-Funnel Digital Services"
+          description="Everything your brand needs to capture search intent, run high-ROAS ad campaigns, and maximize customer lifetime value."
           items={[
             {
-              title: "Web design",
-              description: "Sites that look like nobody else's. Art direction, layouts and motion, designed screen by screen.",
+              title: "Performance Ads & Paid Social",
+              description: "High-ROAS Meta, Google Search, Shopping, and TikTok ad campaigns engineered to scale revenue predictably.",
               tags: [
-                "Art direction",
-                "UI design",
-                "Motion"
+                "Meta & Google Ads",
+                "Retargeting Funnels",
+                "ROAS Optimization"
+              ],
+              icon: "growth"
+            },
+            {
+              title: "SEO & Search Dominance",
+              description: "Technical SEO, intent-focused content strategy, and backlink acceleration to secure #1 organic search rankings.",
+              tags: [
+                "#1 Keyword Ranks",
+                "Technical SEO",
+                "Search Dominance"
               ],
               icon: "browser"
             },
             {
-              title: "Development",
-              description: "Fast, accessible builds on modern stacks. Animations that hold sixty frames.",
+              title: "Creative Production & Video Ads",
+              description: "High-converting UGC, viral ad creatives, and 3D visual assets built to capture immediate scroll attention.",
               tags: [
-                "Next.js",
-                "WebGL",
-                "CMS"
-              ],
-              icon: "code"
-            },
-            {
-              title: "Brand identity",
-              description: "Names, logos, type and colour that carry from the homepage to the business card.",
-              tags: [
-                "Logo",
-                "Visual system",
-                "Guidelines"
+                "Performance Creative",
+                "UGC & Video Ads",
+                "3D Visual Assets"
               ],
               icon: "nib"
             },
             {
-              title: "E-commerce",
-              description: "Stores built to sell. Product pages and checkouts that turn browsers into buyers.",
+              title: "Conversion Web & Landing Pages",
+              description: "High-speed landing pages and ecommerce funnels optimized for high ROAS and seamless micro-conversions.",
               tags: [
-                "Shopify",
-                "Checkout",
-                "Conversion"
+                "CRO Funnels",
+                "High-Speed Web",
+                "Checkout Optimization"
               ],
-              icon: "bag"
+              icon: "code"
             },
             {
-              title: "SEO & growth",
-              description: "Search, analytics and steady experiments so the site keeps earning after launch.",
+              title: "Data Analytics & Scale Strategy",
+              description: "Multi-touch attribution, revenue analytics, and LTV expansion playbooks for enterprise growth.",
               tags: [
-                "SEO",
-                "Analytics",
-                "A/B testing"
+                "Attribution Modeling",
+                "Analytics & LTV",
+                "Scale Playbooks"
               ],
-              icon: "growth"
+              icon: "bag"
             }
           ]}
         />
@@ -125,64 +125,64 @@ export default function HomePage() {
 
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
-          label="Selected work"
-          linkText="View project"
+          label="Selected Growth Projects"
+          linkText="Explore Campaign"
           items={[
             {
-              name: "Vauclair",
-              category: "Watchmaker",
+              name: "Vauclair Luxury",
+              category: "Performance Ads | +280% ROAS",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
-              href: "#"
+              href: "/work"
             },
             {
               name: "Showroom 911",
-              category: "Car dealer",
+              category: "SEO Ranking | #1 Google Rank",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
-              href: "#"
+              href: "/work"
             },
             {
-              name: "Weeby",
-              category: "Prebiotic soda",
+              name: "Weeby Beverage",
+              category: "TikTok Ads & UGC | 4.2M Reach",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
-              href: "#"
+              href: "/work"
             },
             {
-              name: "Funkel",
-              category: "Craft soda",
+              name: "Funkel Craft Soda",
+              category: "D2C Funnel | 3.8% CRO",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
-              href: "#"
+              href: "/work"
             },
             {
-              name: "Solenne",
-              category: "Seaside hotel",
+              name: "Solenne Resort",
+              category: "Google Search Ads | +195% Bookings",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
-              href: "#"
+              href: "/work"
             },
             {
-              name: "Keel",
-              category: "SaaS",
+              name: "Keel SaaS",
+              category: "B2B SEO & Ads | 34% Trial Lift",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
-              href: "#"
+              href: "/work"
             },
             {
               name: "Stack Shack",
-              category: "Burger joint",
+              category: "Local SEO & Social Ads | 2.4x Volume",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
-              href: "#"
+              href: "/work"
             }
           ]}
         />
@@ -190,66 +190,66 @@ export default function HomePage() {
 
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
-          label="Kind words"
-          title="Clients, in their words"
-          description="Founders and teams on what changed once their new site went live."
+          label="Client Impact"
+          title="Growth Stories in Their Words"
+          description="Founders and marketing leaders on how Undertow transformed their revenue trajectory."
           items={[
             {
-              quote: "Undertow understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
+              quote: "Undertow scaled our Meta & Google ad campaigns from $20k to $180k/month while maintaining a 4.2x ROAS. Enquiries and revenue have quadrupled.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
               link: {
-                text: "Read the case study",
-                href: "#work"
+                text: "View case study",
+                href: "/work"
               }
             },
             {
-              quote: "Our website finally feels like arriving at the villa. Direct bookings now outpace the agencies for the first time in our history.",
+              quote: "Our organic search rankings jumped to #1 for all primary high-intent keywords within 4 months. Direct bookings outpace OTA channels significantly.",
               name: "Elena Rossi",
               role: "Owner, Villa Solenne",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
               link: {
-                text: "Read the case study",
-                href: "#work"
+                text: "View case study",
+                href: "/work"
               }
             },
             {
-              quote: "They shipped a complex product site on schedule, with a level of craft our team still points to. Trial signups rose 34% in the first month.",
+              quote: "They completely revamped our paid search funnel and landing page architecture. Free trial signups rose 34% in the very first month.",
               name: "Sophie Lang",
-              role: "Chief Operating Officer, Keel",
+              role: "Chief Operating Officer, Keel SaaS",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
               link: {
-                text: "Read the case study",
-                href: "#work"
+                text: "View case study",
+                href: "/work"
               }
             },
             {
-              quote: "Buyers used to browse us on their phone and then drive to a bigger dealer. Now they book a viewing from the car page. Showroom visits are up 41% since launch.",
+              quote: "Their performance video ad creatives cut our Cost Per Acquisition by 45%. Showroom visits and online vehicle reservations hit record high levels.",
               name: "Marcus Hale",
               role: "Managing Director, Showroom 911",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
               link: {
-                text: "Read the case study",
-                href: "#work"
+                text: "View case study",
+                href: "/work"
               }
             },
             {
-              quote: "We came for a menu site and left with a brand. Online orders doubled in six weeks, and people tag the burgers with our new name on the wrapper.",
+              quote: "We partnered with Undertow for performance ads and conversion optimization. Online store orders doubled in six weeks with incredible retention.",
               name: "Ava Brennan",
               role: "Co-founder, Stack Shack",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
               link: {
-                text: "Read the case study",
-                href: "#work"
+                text: "View case study",
+                href: "/work"
               }
             }
           ]}
           cta={{
-            title: "Be our next story.",
-            text: "Tell us what you are building.",
-            button: "Start a project",
-            href: "#contact"
+            title: "Ready to accelerate your growth?",
+            text: "Get a free growth audit and custom scale proposal.",
+            button: "Claim Your Audit",
+            href: "/contact"
           }}
           dragText="Drag"
         />
@@ -257,16 +257,16 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
-          label="Contact"
-          title="Contact us"
-          description="Tell us about the site you want people to fall into. We reply within one working day."
-          email="hello@undertow.studio"
+          label="Growth Audit"
+          title="Start Your Scale Strategy"
+          description="Tell us about your target revenue goals. We analyze your ads, SEO, and funnels to deliver a custom growth roadmap within 24 hours."
+          email=""
           cta={{
-            text: "Start a project",
-            href: "mailto:hello@undertow.studio"
+            text: "Request Growth Proposal",
+            href: "/contact"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
-          roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
+          roomAlt="A sleek digital agency workspace with illuminated strategy monitors"
         />
       </div>
     </>
