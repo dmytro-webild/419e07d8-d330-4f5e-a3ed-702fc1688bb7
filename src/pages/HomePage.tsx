@@ -67,7 +67,7 @@ export default function HomePage() {
         <ServicesParticleBento
           label="DIGITAL GROWTH AGENCY"
           title="A Digital & Creative Growth House"
-          description="Web design, SEO, paid ads, and social media management, engineered for growth."
+          description="We connect marketing, technology and AI into growth systems that attract customers, convert opportunities and scale your business."
           items={[
             {
               title: "Performance Ads & Paid Social",
