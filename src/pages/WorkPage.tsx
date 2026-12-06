@@ -35,7 +35,7 @@ export default function WorkPage() {
       description: "Engineered multi-channel paid ad campaigns on Meta and Google Search, targeting high-net-worth watch collectors and scaling monthly ad spend 4x efficiently.",
       tags: ["Meta Ads", "Google Shopping", "Attribution Modeling", "Retargeting"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4#_wi=2",
       year: "2026",
     },
     {
@@ -49,7 +49,7 @@ export default function WorkPage() {
       description: "Implemented programmatic technical SEO, intent architecture, and authority backlinking to secure top 3 Google positions across all target regional queries.",
       tags: ["Technical SEO", "Keyword Acceleration", "Local Search", "Content Engine"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4#_wi=2",
       year: "2026",
     },
     {
@@ -63,7 +63,7 @@ export default function WorkPage() {
       description: "Produced 30+ high-engagement UGC and 3D motion ad creatives for TikTok & Reels, unlocking viral customer acquisition for a D2C beverage brand.",
       tags: ["UGC Production", "TikTok Spark Ads", "3D Motion", "Hook Testing"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4#_wi=2",
       year: "2026",
     },
     {
@@ -77,7 +77,7 @@ export default function WorkPage() {
       description: "Redesigned product landing pages, cart drawer upsells, and checkout flows to maximize average order value and turn paid ad clicks into buyers.",
       tags: ["Landing Page CRO", "Shopify Plus", "A/B Testing", "AOV Upsells"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4#_wi=2",
       year: "2025",
     },
     {
@@ -91,7 +91,7 @@ export default function WorkPage() {
       description: "Captured luxury travel intent through hyper-targeted Google Search ads, Meta retargeting, and high-converting direct booking experiences.",
       tags: ["Google Search", "Meta Retargeting", "ROAS Scaling", "CRO"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4#_wi=2",
       year: "2025",
     },
     {
@@ -105,7 +105,7 @@ export default function WorkPage() {
       description: "Built high-ranking topical clusters and paid search landing experiences that converted enterprise software buyers at industry-leading rates.",
       tags: ["B2B SaaS SEO", "Google Ads", "Conversion Rate", "Topical Clusters"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4#_wi=2",
       year: "2025",
     },
     {
@@ -119,7 +119,7 @@ export default function WorkPage() {
       description: "Combined local search optimization with geo-targeted Instagram video ads to drive massive foot traffic and online ordering volume.",
       tags: ["Local SEO", "Instagram Ads", "Geo-Targeting", "Food & Beverage"],
       poster: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
-      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
+      videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4#_wi=2",
       year: "2025",
     },
   ];
