@@ -40,14 +40,14 @@ export default function Layout() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
             <div className="w-9 h-9 rounded-xl bg-white flex items-center justify-center text-black font-bold font-mono text-base shadow-md group-hover:scale-105 transition-transform">
-              U
+              VT
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-lg md:text-xl text-white tracking-tight leading-none font-(family-name:--font-heading)">
-                Undertow
+                Velocity
               </span>
               <span className="text-[10px] font-mono uppercase text-white/50 tracking-[0.2em] leading-tight pt-0.5">
-                Studio
+                Thrust
               </span>
             </div>
           </Link>
@@ -140,10 +140,10 @@ export default function Layout() {
             {/* Column 1: Brand */}
             <div className="md:col-span-5 space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-black font-bold font-mono">
-                  U
+                <div className="w-8 h-8 rounded-lg bg-white flex items-center justify-center text-black font-bold font-mono text-xs">
+                  VT
                 </div>
-                <span className="font-bold text-2xl text-white font-(family-name:--font-heading)">Undertow Studio</span>
+                <span className="font-bold text-2xl text-white font-(family-name:--font-heading)">Velocity Thrust</span>
               </div>
               <p className="text-sm text-white/70 max-w-sm leading-relaxed">
                 A premier Digital & Creative Growth Agency. Scaling ambitious brands through performance ad management, #1 Google search ranking dominance, and conversion funnels.
@@ -179,7 +179,7 @@ export default function Layout() {
           </div>
 
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-white/40">
-            <p>© {new Date().getFullYear()} Undertow Studio. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Velocity Thrust. All rights reserved.</p>
             <div className="flex items-center gap-6">
               <span>London · New York · Global Remote</span>
             </div>

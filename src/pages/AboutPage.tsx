@@ -67,7 +67,7 @@ export default function AboutPage() {
         <div className="space-y-6 pt-10 border-b border-white/10 pb-16">
           <Reveal variant="fade">
             <span className="inline-block text-xs font-mono tracking-[0.2em] uppercase text-white/60 border border-white/15 rounded-full px-4 py-1.5 bg-white/[0.04]">
-              About Undertow Studio
+              About Velocity Thrust
             </span>
           </Reveal>
           <Reveal variant="up" delay={0.1}>
@@ -77,7 +77,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal variant="up" delay={0.2}>
             <p className="text-base md:text-lg text-white/70 max-w-3xl leading-relaxed">
-              Undertow is a premier Digital & Creative Growth Agency. We bridge the gap between high-end digital design and performance-focused revenue marketing.
+              Velocity Thrust is a premier Digital & Creative Growth Agency. We bridge the gap between high-end digital design and performance-focused revenue marketing.
             </p>
           </Reveal>
         </div>
@@ -105,7 +105,7 @@ export default function AboutPage() {
                 Most agencies report on clicks, impressions, and engagement. We obsess over bottom-line revenue, customer acquisition cost (CAC), return on ad spend (ROAS), and organic search domination.
               </p>
               <p className="text-white/70 leading-relaxed text-sm md:text-base">
-                Whether you need to scale Meta and TikTok ads to $100k+/month, achieve #1 Google search rankings for high-intent keywords, or build landing pages that convert cold traffic on first visit—Undertow executes with precision.
+                Whether you need to scale Meta and TikTok ads to $100k+/month, achieve #1 Google search rankings for high-intent keywords, or build landing pages that convert cold traffic on first visit—Velocity Thrust executes with precision.
               </p>
               <ul className="space-y-3 pt-2">
                 {[
@@ -127,7 +127,7 @@ export default function AboutPage() {
             <div className="relative rounded-3xl overflow-hidden border border-white/15 bg-white/[0.03] p-2 shadow-2xl">
               <img
                 src="https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp"
-                alt="Undertow Studio Growth Strategy Team"
+                alt="Velocity Thrust Growth Strategy Team"
                 className="w-full h-[420px] object-cover rounded-2xl"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex items-end p-8">

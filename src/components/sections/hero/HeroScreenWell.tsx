@@ -78,19 +78,11 @@ function makeLogoGeometry(count: number, width: number) {
   const draw = (ctx: CanvasRenderingContext2D) => {
     ctx.fillStyle = "#000";
     ctx.fillRect(0, 0, size, size);
-    ctx.strokeStyle = "#fff";
     ctx.fillStyle = "#fff";
-    ctx.lineWidth = 70;
-    ctx.lineCap = "round";
-    ctx.beginPath();
-    ctx.moveTo(140, 120);
-    ctx.lineTo(140, 290);
-    ctx.arc(256, 290, 116, Math.PI, 0, true);
-    ctx.lineTo(372, 120);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(256, 196, 40, 0, Math.PI * 2);
-    ctx.fill();
+    ctx.font = "900 240px sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("VT", size / 2, size / 2 + 10);
   };
 
   const canvas = document.createElement("canvas");

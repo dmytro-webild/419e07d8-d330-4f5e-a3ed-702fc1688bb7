@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Undertow Studio"
+          brand="Velocity Thrust"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/saas-product.mp4",
@@ -192,10 +192,10 @@ export default function HomePage() {
         <TestimonialDragCarousel
           label="Client Impact"
           title="Growth Stories in Their Words"
-          description="Founders and marketing leaders on how Undertow transformed their revenue trajectory."
+          description="Founders and marketing leaders on how Velocity Thrust transformed their revenue trajectory."
           items={[
             {
-              quote: "Undertow scaled our Meta & Google ad campaigns from $20k to $180k/month while maintaining a 4.2x ROAS. Enquiries and revenue have quadrupled.",
+              quote: "Velocity Thrust scaled our Meta & Google ad campaigns from $20k to $180k/month while maintaining a 4.2x ROAS. Enquiries and revenue have quadrupled.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
@@ -235,7 +235,7 @@ export default function HomePage() {
               }
             },
             {
-              quote: "We partnered with Undertow for performance ads and conversion optimization. Online store orders doubled in six weeks with incredible retention.",
+              quote: "We partnered with Velocity Thrust for performance ads and conversion optimization. Online store orders doubled in six weeks with incredible retention.",
               name: "Ava Brennan",
               role: "Co-founder, Stack Shack",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
