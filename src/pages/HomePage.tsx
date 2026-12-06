@@ -28,7 +28,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/burger-restaurant.mp4"
           ]}
           intro={{
-            title: "Undertow",
+            title: "Velocity Thrust",
             description: "A Digital & Creative Growth Agency. We scale ambitious brands through performance ads, SEO ranking dominance, and high-converting digital experiences."
           }}
           chapters={[
